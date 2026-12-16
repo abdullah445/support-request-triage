@@ -1,0 +1,14 @@
+{
+  "description": "React + Node demo that triages website support requests with transparent, testable rules and an optional LLM adapter boundary.",
+  "engines": {
+    "node": ">=20"
+  },
+  "name": "support-request-triage",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
